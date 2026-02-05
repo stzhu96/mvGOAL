@@ -12,3 +12,5 @@ Imports: Ball, glmnet, MASS, Matrix, survey, wCorr
 RoxygenNote: 7.3.2
 NeedsCompilation: no
 Packaged: 2026-02-05 01:11:35 UTC; Admin
+URL: https://github.com/stzhu96/mvGOAL
+BugReports: https://github.com/stzhu96/mvGOAL/issues
